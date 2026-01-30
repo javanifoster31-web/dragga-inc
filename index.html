@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Dragga Inc</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Montserrat:wght@300;400&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+body{
+font-family:'Montserrat',sans-serif;
+color:#d9d9d9;
+letter-spacing:1px;
+background:linear-gradient(120deg,#0a0a0a,#1a1a1a,#2b2b2b,#111111);
+background-size:300% 300%;
+animation:luxuryFlow 18s ease infinite;
+}
+@keyframes luxuryFlow{
+0%{background-position:0% 50%;}
+50%{background-position:100% 50%;}
+100%{background-position:0% 50%;}
+}
+header{display:flex;justify-content:space-between;align-items:center;padding:25px 8%;border-bottom:1px solid rgba(255,255,255,0.05);}
+.logo{font-family:'Playfair Display',serif;font-size:28px;color:#f2f2f2;letter-spacing:2px;}
+nav a{margin-left:30px;text-decoration:none;color:#aaa;font-size:14px;}
+nav a:hover{color:#fff;}
+.hero{height:85vh;display:flex;justify-content:center;align-items:center;text-align:center;padding:0 10%;}
+.hero h1{font-family:'Playfair Display',serif;font-size:52px;color:#fff;margin-bottom:20px;}
+.hero p{color:#999;font-size:16px;margin-bottom:40px;}
+.btn{padding:14px 35px;border:1px solid #666;color:#fff;text-decoration:none;font-size:14px;}
+.btn:hover{background:#d9d9d9;color:#000;}
+section{padding:100px 8%;border-top:1px solid rgba(255,255,255,0.04);}
+.section-title{font-family:'Playfair Display',serif;font-size:28px;margin-bottom:20px;color:#f5f5f5;}
+footer{text-align:center;padding:40px 0;border-top:1px solid rgba(255,255,255,0.05);color:#666;font-size:13px;}
+</style>
+</head>
+<body>
+<header>
+<div class="logo">DRAGGA INC</div>
+<nav>
+<a href="#about">About</a>
+<a href="#brand">Brand</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+<section class="hero">
+<div>
+<h1>Refined. Powerful. Silent.</h1>
+<p>Luxury presence. Understood, not announced.</p>
+<a href="#brand" class="btn">Enter</a>
+</div>
+</section>
+<section id="about">
+<h2 class="section-title">About</h2>
+<p>Founded by Sponsa, Dragga Inc represents discipline, quiet ambition, and elevated taste.</p>
+</section>
+<section id="brand">
+<h2 class="section-title">The Brand</h2>
+<p>Chrome tones. Cool black. Minimal expression. Dragga Inc is more than a name — it's a standard.</p>
+</section>
+<section id="contact">
+<h2 class="section-title">Contact</h2>
+<p>Business inquiries only.</p>
+</section>
+<footer>© 2026 Dragga Inc — All Rights Reserved</footer>
+</body>
+</html>
